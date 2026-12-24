@@ -12,7 +12,7 @@ DOMAIN-SUFFIX,liumingye.cn
 DOMAIN-SUFFIX,playgm.cc
 DOMAIN-SUFFIX,roonlabs.net
 DOMAIN-SUFFIX,api-flowercloud.com
-DOMAIN-SUFFIX,api-flowercloud.net
+DOMAIN-SUFFIX,flowercloud.net
 DOMAIN-SUFFIX,acgndog.com
 DOMAIN-SUFFIX,sun-panel.top
 DOMAIN-SUFFIX,yoozb.live
