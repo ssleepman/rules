@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,playgm.cc
 DOMAIN-SUFFIX,roonlabs.net
 DOMAIN-SUFFIX,api-flowercloud.com
 DOMAIN-SUFFIX,flowercloud.net
+DOMAIN-SUFFIX,api-huacloud.com
 DOMAIN-SUFFIX,acgndog.com
 DOMAIN-SUFFIX,sun-panel.top
 DOMAIN-SUFFIX,yoozb.live
